@@ -8,6 +8,7 @@ LINE = "Sorry I'm late: the reindeer unionised at midnight, and Dasher now requi
 CAP = 140
 
 
+# revision: gate wording clarified, output unchanged
 def validate(value):
     words = value.split()
     if not words:
